@@ -15,22 +15,22 @@ The scripts are plain .txt files and have a _off-side rule_ syntax similar to th
 * otherwise, the value must be specified in the following lines, with an extra level of indentation. In general, indentation is used to mark the scopes of operators, thus avoiding any ambiguity.
 * in a line, everything after a # is ignored
 * after a \#\* at the start of a line, everything in the text will be ignore until a \*\# appears at the start of a line.
-
-   \# Definition of entity_1
-   entity_1
-     property_1 value1
-   property_2 value2
-   \n
-     block_1 \# A condition block
-       scope
-         condition1
-         not condition2
-     block_2  \# A command block
-       scope
-         command 
-    \n
-   \# More entities
-   entity_2
-   \#\*
-  ...
-   \*\#
+`
+\n\# Definition of entity_1
+\nentity_1
+\n  property_1 value1
+\n  property_2 value2
+\n\n
+\n  block_1 \# A condition block
+\n    scope
+\n      condition1
+\n      not condition2
+\n  block_2  \# A command block
+\n    scope
+\n      command 
+\n
+\n\# More entities
+\nentity_2
+\n\#\*
+\n...
+\n\*\#`
