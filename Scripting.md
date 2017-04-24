@@ -19,7 +19,6 @@ The scripts are plain .txt files and have a _off-side rule_ syntax similar to th
 
 `
 \n\# Definition of entity_1
-
 \nentity_1
   property_1 value1
 \n  property_2 value2
