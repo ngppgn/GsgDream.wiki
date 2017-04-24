@@ -16,8 +16,10 @@ The scripts are plain .txt files and have a _off-side rule_ syntax similar to th
 * otherwise, the value must be specified in the following lines, with an extra level of indentation. In general, indentation is used to mark the scopes of operators, thus avoiding any ambiguity.
 * in a line, everything after a # is ignored
 * after a \#\* at the start of a line, everything in the text will be ignore until a \*\# appears at the start of a line.
+
 `
 \n\# Definition of entity_1
+
 \nentity_1
   property_1 value1
 \n  property_2 value2
