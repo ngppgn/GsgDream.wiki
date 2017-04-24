@@ -18,21 +18,20 @@ The scripts are plain .txt files and have a _off-side rule_ syntax similar to th
 * after a \#\* at the start of a line, everything in the text will be ignore until a \*\# appears at the start of a line.
 
 >\# Definition of entity_1
-
-`entity_1
+entity_1
   property_1 value1
-\n  property_2 value2
-\n\n
-\n  block_1 \# A condition block
-\n    scope
-\n      condition1
-\n      not condition2
-\n  block_2  \# A command block
-\n    scope
-\n      command 
+  property_2 value2
 \n
-\n\# More entities
+  block_1 \# A condition block
+    scope
+      condition1
+      not condition2
+  block_2  \# A command block
+    scope
+      command 
+\n
+\# More entities
 \nentity_2
-\n\#\*
+\#\*
 \n...
 \n\*\#`
