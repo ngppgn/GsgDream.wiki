@@ -7,6 +7,7 @@ properties (or "flags")
 pre-defined functions (or "blocks") attached and called in a specific order by the engine, and containing scopes, conditions and commands.
 A relatively unique characteristic is the engine ability to display dynamically a textual representation of those "blocks" (each scope, condition and command being localized), for the player to preview the effects of an action before taking it or know why a decision isn't available, and without any extra work required by modders.
 
+
 # Basics
 
 The scripts are plain .txt files and have a _off-side rule_ syntax similar to that of programming languages like python (though closer to written English):
@@ -18,7 +19,7 @@ The scripts are plain .txt files and have a _off-side rule_ syntax similar to th
 `
 \n\# Definition of entity_1
 \nentity_1
-\n  property_1 value1
+  property_1 value1
 \n  property_2 value2
 \n\n
 \n  block_1 \# A condition block
